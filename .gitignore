@@ -1,0 +1,58 @@
+# ============================================================
+# Jabulani Automation - .gitignore
+# ============================================================
+
+# --- Environment & Secrets (NEVER COMMIT THESE) ---
+.env
+.env.local
+.env.production
+backend/.env
+
+# --- WhatsApp Session Data (Personal Auth - NEVER COMMIT) ---
+whatsapp-session/
+backend/whatsapp-session/
+.wwebjs_cache/
+backend/.wwebjs_cache/
+*.session
+*.json.key
+
+# --- Node Dependencies ---
+node_modules/
+backend/node_modules/
+web/node_modules/
+frontend/node_modules/
+
+# --- Build Artifacts ---
+web/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# --- Uploaded Files ---
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# --- Log Files ---
+*.log
+logs.txt
+status.txt
+debug_log.txt
+backend/debug_log.txt
+pm2-*.log
+
+# --- OCR Engine (Large Binary) ---
+*.traineddata
+backend/*.traineddata
+
+# --- Database & Large Files ---
+*.sql.bak
+*.dump
+
+# --- OS & Editor Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Misc ---
+*.tmp
+*.cache
